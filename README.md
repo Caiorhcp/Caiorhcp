@@ -20,7 +20,7 @@
   <tr>
     <td width="150" align="center">
       <a href="https://veritasdev.vercel.app">
-        <img src="https://raw.githubusercontent.com/Caiorhcp/veritas/main/brand/logo-mark.svg" alt="Logo do Veritas" width="110">
+        <img src="https://veritasdev.vercel.app/apple-icon.png" alt="Logo do Veritas" width="110">
       </a>
     </td>
     <td>
